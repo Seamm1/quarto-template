@@ -1,0 +1,14 @@
+{
+  "index.qmd": {
+    "index.html": "69d542c5"
+  },
+  "chapters/bab-1.qmd": {
+    "bab-1.html": "9b7ec112"
+  },
+  "chapters/bab-2.qmd": {
+    "bab-2.html": "daeea788"
+  },
+  "references/referensi.qmd": {
+    "referensi.html": "a7651a1c"
+  }
+}
