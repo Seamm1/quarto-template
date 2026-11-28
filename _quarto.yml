@@ -8,12 +8,12 @@ project:
     - assets/epub-reader.js
 
 book:
-  title: "Quarto Template"
-  author: "Bakti Siregar, M.Sc."
+  title: "Buku Statistika"
+  author: "Samuel Christopher Wanca"
   date: today
-  description: "Deskripsi singkat tentang buku"
+  description: "Deskripsi singkat tentang buku ini. Buku ini membahas tentang statistika dan berbagai konsep penting di dalamnya."
   cover-image: images/Cover.png
-  repo-url: https://github.com/pakardata1/ebook-template-quarto.git
+  repo-url: https://github.com/Seamm1/quarto-template
   repo-actions: [edit, issue]
   sidebar:
     tools:
@@ -29,7 +29,6 @@ book:
     - index.qmd
     - chapters/bab-1.qmd
     - chapters/bab-2.qmd
-    - chapters/bab-3.qmd
     - references/referensi.qmd
 
 bibliography:
@@ -52,7 +51,7 @@ format:
     include-after-body: assets/hover-preview.html
     include-in-header:
       text: |
-        <meta name="author" content="Bakti Siregar, M.Sc.">
+        <meta name="author" content="Samuel Christopher Wanca">
   pdf:
     documentclass: book
     pdf-engine: xelatex

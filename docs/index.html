@@ -6,11 +6,11 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="author" content="Bakti Siregar, M.Sc.">
+<meta name="author" content="Samuel Christopher Wanca">
 <meta name="dcterms.date" content="2026-11-28">
-<meta name="description" content="Deskripsi Singkat">
+<meta name="description" content="Panduan belajar statistika yang memadukan konsep, simulasi, dan kode R untuk memahami distribusi sampling dan pengujian hipotesis">
 
-<title>Quarto Template</title>
+<title>Buku Statistika</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -99,7 +99,7 @@ div.csl-indent {
   }
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
-<meta name="author" content="Bakti Siregar, M.Sc.">
+<meta name="author" content="Samuel Christopher Wanca">
 
 
 <link rel="stylesheet" href="assets/style.css">
@@ -129,11 +129,11 @@ div.csl-indent {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Situs web">
     <div class="pt-lg-2 mt-2 text-left sidebar-header">
     <div class="sidebar-title mb-0 py-0">
-      <a href="./">Quarto Template</a> 
+      <a href="./">Buku Statistika</a> 
         <div class="sidebar-tools-main tools-wide">
     <a href="./Quarto-Template.pdf" title="Pratinjau PDF" class="quarto-navigation-tool px-1" aria-label="Pratinjau PDF"><i class="bi bi-file-pdf"></i></a>
     <a href="./epub-reader.html" title="Pratinjau EPUB" class="quarto-navigation-tool px-1" aria-label="Pratinjau EPUB"><i class="bi bi-journal"></i></a>
-    <a href="https://github.com/pakardata1/ebook-template-quarto.git" title="Kode Sumber" class="quarto-navigation-tool px-1" aria-label="Kode Sumber"><i class="bi bi-github"></i></a>
+    <a href="https://github.com/Seamm1/quarto-template" title="Kode Sumber" class="quarto-navigation-tool px-1" aria-label="Kode Sumber"><i class="bi bi-github"></i></a>
 </div>
     </div>
       </div>
@@ -153,19 +153,13 @@ div.csl-indent {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chapters/bab-1.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Distribusi Sampling</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Sampling Distribution dan Estimasi</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./chapters/bab-2.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Hypothesis Testing</span></span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./chapters/bab-3.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">3</span>&nbsp; <span class="chapter-title">Bab3</span></span></a>
   </div>
 </li>
         <li class="sidebar-item">
@@ -191,19 +185,19 @@ div.csl-indent {
   <li><a href="#masukan-saran" id="toc-masukan-saran" class="nav-link" data-scroll-target="#masukan-saran">Masukan &amp; Saran</a></li>
   </ul></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/pakardata1/ebook-template-quarto.git/edit/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>Sunting laman ini</a></li><li><a href="https://github.com/pakardata1/ebook-template-quarto.git/issues/new" class="toc-action"><i class="bi empty"></i>Laporkan isu</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/Seamm1/quarto-template/edit/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>Sunting laman ini</a></li><li><a href="https://github.com/Seamm1/quarto-template/issues/new" class="toc-action"><i class="bi empty"></i>Laporkan isu</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Quarto Template</h1>
+<h1 class="title">Buku Statistika</h1>
 </div>
 
 <div>
   <div class="description">
-    Deskripsi Singkat
+    Panduan belajar statistika yang memadukan konsep, simulasi, dan kode R untuk memahami distribusi sampling dan pengujian hipotesis
   </div>
 </div>
 
@@ -213,7 +207,7 @@ div.csl-indent {
     <div>
     <div class="quarto-title-meta-heading">Penulis</div>
     <div class="quarto-title-meta-contents">
-             <p>Bakti Siregar, M.Sc. </p>
+             <p>Samuel Christopher Wanca </p>
           </div>
   </div>
     
@@ -234,44 +228,44 @@ div.csl-indent {
 
 
 <section id="kata-pengantar" class="level1 unnumbered">
-<h1 class="unnumbered">Kata Pengantar</h1><p><img src="images/Cover.png" title="Quarto Template" class="quarto-cover-image nolightbox img-fluid"></p>
-<p>Dengan mengucap syukur kepada Tuhan Yang Maha Esa, saya sangat senang dapat mempersembahkan eBook <strong>“Quarto Template”</strong> kepada para pembaca dan pengguna. eBook ini disusun sebagai panduan praktis untuk membantu mahasiswa, dosen, peneliti, serta praktisi dalam memanfaatkan Quarto sebagai salah satu perangkat untuk menyusun, mengelola, dan menerbitkan dokumen secara profesional.</p>
-<p>Quarto merupakan perangkat <em>open-source scientific and technical publishing</em> yang memungkinkan pengguna mengintegrasikan teks, kode pemrograman, hasil analisis, visualisasi data, serta berbagai elemen pendukung lainnya ke dalam satu dokumen. Dengan Quarto, proses penulisan dan publikasi dapat dilakukan secara lebih terstruktur, reproducible, dan efisien dalam berbagai format keluaran, seperti HTML, PDF, Microsoft Word, serta format publikasi lainnya.</p>
-<p>Contoh sitasi: tuliskan <code>[@xie2015]</code> untuk merujuk entri <code>xie2015</code> di <code>references/book.bib</code>. Pada hasil render, sitasinya tampil seperti ini <span class="citation" data-cites="xie2015"><a href="#ref-xie2015" role="doc-biblioref">[1]</a></span>.</p>
-<p>Melalui eBook ini, pembaca akan diperkenalkan pada penggunaan template Quarto, mulai dari pengenalan struktur proyek, pengaturan konfigurasi, penulisan dokumen menggunakan Markdown, integrasi kode pemrograman, pengelolaan referensi, hingga proses <em>rendering</em> menjadi dokumen yang siap digunakan dan dipublikasikan.</p>
-<p>Materi disusun secara bertahap agar mudah dipahami dan dipraktikkan, termasuk oleh pengguna yang baru pertama kali mengenal Quarto. Template dan contoh yang disajikan diharapkan dapat menjadi referensi dalam mengembangkan berbagai kebutuhan dokumentasi akademik, laporan penelitian, modul pembelajaran, buku elektronik, maupun publikasi berbasis data.</p>
-<p>Saya berharap eBook ini dapat memberikan manfaat nyata dalam mendukung peningkatan literasi digital, produktivitas akademik, dan penerapan praktik penulisan ilmiah yang modern. Lebih dari sekadar panduan teknis, eBook ini diharapkan dapat mendorong pembaca untuk mengeksplorasi berbagai kemampuan Quarto dan mengembangkan template sesuai dengan kebutuhan masing-masing.</p>
-<p>Saya menyadari bahwa eBook ini masih memiliki ruang untuk penyempurnaan. Oleh karena itu, kritik, saran, dan masukan dari para pembaca sangat diharapkan sebagai bahan evaluasi untuk pengembangan edisi berikutnya.</p>
-<p>Akhir kata, semoga eBook ini dapat menjadi referensi yang bermanfaat dan memberikan kontribusi positif bagi dunia pendidikan, penelitian, dan pengembangan ilmu pengetahuan.</p>
-<p><strong>Bakti Siregar, M.Sc.</strong><br>
-Penulis</p>
+<h1 class="unnumbered">Kata Pengantar</h1><p><img src="images/Cover.png" title="Buku Statistika" class="quarto-cover-image nolightbox img-fluid"></p>
+<p>Puji syukur ke hadirat Tuhan Yang Maha Esa atas terselesaikannya eBook <strong>“Statistika”</strong> ini. eBook ini disusun sebagai catatan belajar dan panduan praktis untuk memahami konsep dasar statistika, khususnya distribusi sampling dan pengujian hipotesis, beserta penerapannya menggunakan R.</p>
+<p>Seluruh materi ditulis dengan Quarto, sehingga teks, kode R, hasil analisis, dan visualisasi data berada dalam satu dokumen yang bisa direproduksi dan diterbitkan ke berbagai format, seperti HTML dan PDF.</p>
+<p>Contoh sitasi: tuliskan <code>[@xie2015]</code> untuk merujuk entri <code>xie2015</code> di <code>references/book.bib</code>. Pada hasil render, sitasinya tampil seperti ini <span class="citation" data-cites="xie2015"><a href="references/referensi.html#ref-xie2015" role="doc-biblioref">[1]</a></span>.</p>
+<p>Materi disusun bertahap agar mudah dipahami dan dipraktikkan, mulai dari simulasi populasi dan sampel, distribusi sampling, hingga uji hipotesis.</p>
+<p>Penulis menyadari eBook ini masih jauh dari sempurna. Kritik dan saran dari pembaca sangat diharapkan untuk perbaikan ke depannya.</p>
+<p>Semoga eBook ini bermanfaat bagi para pembacanya.</p>
+<p><strong>Samuel Christopher Wanca</strong> Penulis</p>
 <section id="penulis" class="level2">
 <h2 class="anchored" data-anchor-id="penulis">Penulis</h2>
 <div class="quarto-figure quarto-figure-right">
 <figure class="figure">
-<p><img src="images/author/Bakti.png" class="author-portrait img-fluid figure-img" style="width:1.5in"></p>
-<figcaption>Foto Bakti Siregar, M.Sc.</figcaption>
+<p><img src="images/author/Samuel.png" class="author-portrait img-fluid figure-img" style="width:1.5in"></p>
+<figcaption>Samuel Christopher Wanca</figcaption>
 </figure>
 </div>
-<p><strong><a href="https://www.linkedin.com/in/dsciencelabs/">Bakti Siregar, M.Sc., CDS</a></strong> bekerja sebagai Dosen di Prodi Sains Data Institut Teknologi Sains Bandung. Beliau adalah meraih gelar Magister-nya dari Departemen Matematika Terapan (Applied Mathematics) National Sun Yat Sen University, Taiwan. Selain mengajar beliau juga pernah bekerja sebagai <strong>Data Scientist Freelance</strong> di perusahaan-perusahaan ternama seperti <a href="https://www.jne.co.id/id/beranda">JNE</a>, <a href="https://www.samoragroup.co.id/home/en">Samora Group</a>, <a href="https://www.pertamina.com/">Pertamina</a>, dan saat ini masih aktif sebagai <strong>Data Scientist Freelance</strong> di <a href="PT. Green City Traffic">PT. Green City Traffic</a>. Beliau memiliki antusiasme khusus dalam mengerjakan proyek (mengajar) Big Data Analytics, Machine Learning, Optimisasi, dan Analisis Time Series di bidang keuangan dan investasi. Keahlian utama yang dimilikinya adalah bahasa pemrograman Statistik seperti R Studio dan Python. Beliau juga sudah terbiasa dalam mengaplikasikan sistem basis data MySQL/NoSQL untuk manajemen data, serta mahir dalam menggunakan tools Big Data seperti Spark dan Hadoop. Beberapa project beliau dapat dilihat di link berikut: <a href="https://rpubs.com/dsciencelabs">Rpubs</a>, <a href="https://github.com/dsciencelabs">Github</a>, <a href="https://dsciencelabs.github.io/web/index.html">Website</a>, dan <a href="https://www.kaggle.com/baktisiregar/code">Kaggle</a>.</p>
+<p><strong><a href="https://www.linkedin.com/in/samuel-wanca-007b30427">Samuel Christopher Wanca</a></strong> Saya merupakan mahasiswa Institut Teknologi Sains Bandung (ITSB) yang mengambil Program Studi Sains Data. Saya memiliki ketertarikan pada pengolahan dan analisis data, serta bagaimana data dapat digunakan untuk menemukan informasi, membuat keputusan, dan memecahkan berbagai masalah. Saya juga ingin mengembangkan kemampuan di bidang teknologi, statistik, dan pemrograman untuk menunjang kemampuan saya di dunia data.Bagi saya, data bukan sekadar angka. Data adalah bahan baku untuk memahami dunia: mulai dari mengenali pola, menguji dugaan, hingga mengambil keputusan yang bisa dipertanggungjawabkan. Karena itu, saya percaya analisis yang baik harus berpijak pada tiga hal: pemahaman statistika yang kuat, kemampuan pemrograman yang mumpuni, dan pemanfaatan teknologi yang tepat.</p>
+<p>Saat ini saya aktif mendalami R dan Quarto untuk membangun analisis yang rapi, transparan, dan dapat direproduksi, serta mempelajari konsep-konsep statistika seperti distribusi sampling dan pengujian hipotesis. Ke depan, saya ingin terus mengembangkan keahlian di bidang analisis data, visualisasi, dan <em>machine learning</em>, agar bisa berkontribusi lewat solusi berbasis data yang berdampak nyata.</p>
+<p>eBook ini adalah bagian dari proses belajar saya. Semoga bisa bermanfaat, dan saya sangat terbuka terhadap kritik dan saran dari para pembaca.</p>
 </section>
 <section id="ucapan-terima-kasih" class="level2">
 <h2 class="anchored" data-anchor-id="ucapan-terima-kasih">Ucapan Terima Kasih</h2>
-<p>Proses penulisan Tempate eBook ini tidak terlepas dari dukungan berbagai pihak. Saya ingin mengucapkan terima kasih kepada:</p>
+<p>Penulisan eBook ini tidak terlepas dari dukungan banyak pihak. Dengan tulus, saya mengucapkan terima kasih kepada:</p>
 <ul>
-<li><strong>Keluarga</strong> yang selalu memberikan dukungan moral dan semangat tanpa henti.</li>
-<li><strong>Rekan-rekan dan Kolaborator</strong> yang telah memberikan masukan, saran, dan kritik yang konstruktif.</li>
-<li>Institusi dan Organisasi, Khususnya <strong><a href="https://itsb.ac.id/">ITSB</a></strong> yang telah menyediakan sumber daya dan fasilitas yang diperlukan selama proses penelitian dan penulisan.</li>
+<li><strong>Keluarga</strong> yang selalu memberikan doa, dukungan moral, dan semangat tanpa henti.</li>
+<li><strong>Teman-teman dan rekan belajar</strong> yang telah berbagi masukan, diskusi, dan kritik yang membangun.</li>
+<li><strong>Dosen dan pengajar</strong> yang telah membimbing dan membuka wawasan saya di bidang sains data dan statistika.</li>
+<li><strong><a href="https://itsb.ac.id/">Institut Teknologi Sains Bandung (ITSB)</a></strong> yang telah menyediakan lingkungan belajar dan fasilitas selama proses penulisan ini.</li>
 </ul>
-<p>Saya berharap Template eBook ini dapat menjadi referensi yang bermanfaat dan memberikan inspirasi serta pengetahuan baru bagi pembaca. Semoga Ebook ini dapat memenuhi ekspektasi dan kebutuhan para pembaca dan semoga ilmu yang disampaikan dapat bermanfaat bagi semua.</p>
+<p>Semoga eBook ini dapat menjadi referensi yang bermanfaat serta memberikan pengetahuan baru bagi para pembacanya. Semoga ilmu yang disampaikan dapat berguna bagi semua.</p>
 </section>
 <section id="masukan-saran" class="level2">
 <h2 class="anchored" data-anchor-id="masukan-saran">Masukan &amp; Saran</h2>
-<p>Semua masukan dan tanggapan Anda sangat berarti bagi kami untuk memperbaiki Ebook Quarto Template ini kedepannya. Bagi para pembaca/pengguna yang ingin menyampaikan masukan dan tanggapan, dipersilahkan melalui kontak dibawah ini!</p>
-<p><strong>Email:</strong> dsciencelabs@outlook.com</p>
+<p>Setiap masukan dan tanggapan dari Anda sangat berarti bagi saya untuk menyempurnakan eBook ini ke depannya. Bagi pembaca yang ingin menyampaikan kritik, saran, atau sekadar berdiskusi tentang data dan statistika, silakan hubungi saya melalui kontak berikut:</p>
+<p><strong>Email:</strong> samuelrupup@gmail.com</p>
 
 
-<div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list">
+<div id="refs" class="references csl-bib-body" data-entry-spacing="0" role="list" style="display: none">
 <div id="ref-xie2015" class="csl-entry" role="listitem">
 <div class="csl-left-margin">[1] </div><div class="csl-right-inline">Y. Xie, <em><a href="http://yihui.name/knitr/">Dynamic Documents with <span>R</span> and knitr</a></em>, 2nd ed. Boca Raton, Florida: Chapman; Hall/CRC, 2015.</div>
 </div>
@@ -810,8 +804,8 @@ document.querySelectorAll('a[href^="http://"], a[href^="https://"]').forEach((li
   <div class="nav-page nav-page-previous">
   </div>
   <div class="nav-page nav-page-next">
-      <a href="./chapters/bab-1.html" class="pagination-link" aria-label="Distribusi Sampling">
-        <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Distribusi Sampling</span></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="./chapters/bab-1.html" class="pagination-link" aria-label="Sampling Distribution dan Estimasi">
+        <span class="nav-page-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Sampling Distribution dan Estimasi</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav>
@@ -820,5 +814,5 @@ document.querySelectorAll('a[href^="http://"], a[href^="https://"]').forEach((li
 
 
 
-<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/pakardata1/ebook-template-quarto.git/edit/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>Sunting laman ini</a></li><li><a href="https://github.com/pakardata1/ebook-template-quarto.git/issues/new" class="toc-action"><i class="bi empty"></i>Laporkan isu</a></li></ul></div></div></div></footer><script src="site_libs/quarto-html/zenscroll-min.js"></script>
+<footer class="footer"><div class="nav-footer"><div class="nav-footer-center"><div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Seamm1/quarto-template/edit/main/index.qmd" class="toc-action"><i class="bi bi-github"></i>Sunting laman ini</a></li><li><a href="https://github.com/Seamm1/quarto-template/issues/new" class="toc-action"><i class="bi empty"></i>Laporkan isu</a></li></ul></div></div></div></footer><script src="site_libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
