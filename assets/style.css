@@ -199,3 +199,7 @@ body {
 *::-moz-selection {
   background: none;
 }
+.sidebar-logo {
+  border-radius: 50%;
+  border: 3px solid #2c5282;
+}
