@@ -69,6 +69,8 @@ execute:
   message: false
 
 lang: id
+
+
 project:
   type: book
   output-dir: docs
