@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ---
 title: "Ringkasan Minggu 1-7 dan Studi Kasus EDA"              # Judul utama dokumen
 subtitle: "Soal_UTS_Pengantar_Statistika_SDT-1305-2"            # Subjudul sesi
@@ -62,6 +63,8 @@ Saya merupakan mahasiswa **Institut Teknologi Sains Bandung (ITSB)** yang mengam
 ---
 
 
+=======
+>>>>>>> 99283a57dfd72c0a3f1c0fc658cc69a8ece6008e
 # Uji z dan Uji t
 
 ## Memilih Uji yang Tepat

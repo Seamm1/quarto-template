@@ -70,3 +70,13 @@ execute:
   message: false
 
 lang: id
+<<<<<<< HEAD
+=======
+
+
+project:
+  type: book
+  output-dir: docs
+  resources:
+    - images/
+>>>>>>> 99283a57dfd72c0a3f1c0fc658cc69a8ece6008e
