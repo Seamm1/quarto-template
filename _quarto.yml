@@ -6,6 +6,8 @@ project:
     - images/author/samuel.png
     - epub-reader.html
     - assets/epub-reader.js
+  sidebar:
+    logo: images/author/samuel.png
 
 book:
   title: "Buku Statistika"
@@ -70,13 +72,3 @@ execute:
   message: false
 
 lang: id
-<<<<<<< HEAD
-=======
-
-
-project:
-  type: book
-  output-dir: docs
-  resources:
-    - images/
->>>>>>> 99283a57dfd72c0a3f1c0fc658cc69a8ece6008e
