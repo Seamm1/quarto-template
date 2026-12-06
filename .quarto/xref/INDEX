@@ -10,5 +10,8 @@
   },
   "references/referensi.qmd": {
     "referensi.html": "a7651a1c"
+  },
+  "chapters/bab-3.qmd": {
+    "bab-3.html": "30b365ef"
   }
 }

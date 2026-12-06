@@ -29,6 +29,7 @@ book:
     - index.qmd
     - chapters/bab-1.qmd
     - chapters/bab-2.qmd
+    - chapters/bab-3.qmd
     - references/referensi.qmd
 
 bibliography:
@@ -69,10 +70,3 @@ execute:
   message: false
 
 lang: id
-
-
-project:
-  type: book
-  output-dir: docs
-  resources:
-    - images/
