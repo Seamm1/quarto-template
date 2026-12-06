@@ -3,11 +3,9 @@ project:
   output-dir: docs
   resources:
     - .nojekyll
-    - images/author/samuel.png
+    - images/author/Samuel.png
     - epub-reader.html
     - assets/epub-reader.js
-  sidebar:
-    logo: images/author/samuel.png
 
 book:
   title: "Buku Statistika"
