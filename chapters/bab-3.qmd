@@ -1,4 +1,4 @@
-# Uji z dan Uji t
+# Uji z dan Uji tquarto render
 
 ## Memilih Uji yang Tepat
 
